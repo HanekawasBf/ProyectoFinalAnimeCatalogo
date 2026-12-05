@@ -34,7 +34,7 @@ function Login() {
   return (
     <Layout>
       <h2>{modo === "login" ? "Iniciar sesión" : "Crear cuenta"}</h2>
-      <form className="resena-form" onSubmit={enviar}>
+      <form className="resena-form form-centrado" onSubmit={enviar}>
         <input
           type="text"
           placeholder="Usuario"

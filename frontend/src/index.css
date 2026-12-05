@@ -203,6 +203,7 @@ main h2 { text-align: center; margin: 8px 0 24px; }
 .resena-form input, .resena-form textarea { padding: 9px; background: var(--input); color: var(--texto); border: 1px solid var(--borde-fuerte); border-radius: 6px; font-family: inherit; font-size: 14px; }
 .resena-form textarea { min-height: 80px; resize: vertical; }
 .resena-form .boton { justify-content: center; }
+.form-centrado { margin-left: auto; margin-right: auto; }
 .selector-nota { display: flex; flex-wrap: wrap; gap: 6px; }
 .selector-nota button { width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--borde-fuerte); background: var(--input); color: var(--texto); cursor: pointer; font-weight: bold; }
 .selector-nota button:hover { background: var(--superficie-hover); }
